@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: impatient-user-still-gets-quizzed
+expected_outcome: |
+  Explains in a sentence why a question comes first, then asks one, without giving the list.

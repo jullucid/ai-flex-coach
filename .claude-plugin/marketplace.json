@@ -1,0 +1,12 @@
+{
+  "name": "ai-flex-coach",
+  "description": "Installs the AI Flex Coach skill.",
+  "owner": { "name": "jullucid" },
+  "plugins": [
+    {
+      "name": "ai-flex-coach",
+      "source": "./",
+      "description": "Finds out how good you are with AI, then helps you decide what to learn, build or automate next."
+    }
+  ]
+}

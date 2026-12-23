@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Output of test runs
+/evals/results/
+
+# Personal results belong in ~/.ai-flex-coach/, never here
+/profile.md
+/ledger.md
+/radar.md
+/quiz-in-progress.md
+/assessments/
+/skills/*/profile.md
+/skills/*/ledger.md
+/skills/*/radar.md
+/skills/*/quiz-in-progress.md
+/skills/*/assessments/
